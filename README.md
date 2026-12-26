@@ -1,4 +1,4 @@
-# Adobe Acrobat / Reader et Microsoft Purview (MIP) : correction Intune
+# Adobe Acrobat / Reader et Microsoft Purview (MIP) : Correction Intune
 
 Deux paquets Intune Remediations qui détectent et appliquent la configuration MIP d'Adobe sous `HKLM\SOFTWARE\Policies\Adobe\<produit>\DC\FeatureLockDown`.
 
